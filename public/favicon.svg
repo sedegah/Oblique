@@ -1,31 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <rect x="1" y="1" width="62" height="62" rx="16" fill="#120e1e" stroke="#ffffff26" stroke-width="2" />
   <defs>
-    <clipPath id="s0"><path d="M12.5 0h11.5l-15 64H-2.5Z" /></clipPath>
-    <clipPath id="s1"><path d="M26.2 0h11.5l-15 64H11.2Z" /></clipPath>
-    <clipPath id="s2"><path d="M39.9 0h11.5l-15 64H24.9Z" /></clipPath>
-    <clipPath id="s3"><path d="M53.6 0h13l-15 64H38.6Z" /></clipPath>
+    <clipPath id="o0"><path d="M15.5 0h10.5l-15 64H4.5Z" /></clipPath>
+    <clipPath id="o1"><path d="M27.8 0h10.5l-15 64H16.8Z" /></clipPath>
+    <clipPath id="o2"><path d="M40.1 0h10.5l-15 64H29.1Z" /></clipPath>
+    <clipPath id="o3"><path d="M52.4 0h12l-15 64H41.4Z" /></clipPath>
   </defs>
-  <g transform="translate(32 32) scale(1.16) translate(-32 -32)">
-    <g transform="translate(0 3)">
-      <g clip-path="url(#s0)">
-        <path transform="skewX(-13) translate(7.5 0)" d="M32 7a25 25 0 1 1 0 50a25 25 0 1 1 0-50ZM32 20.5a11.5 11.5 0 1 0 0 23a11.5 11.5 0 1 0 0-23Z" fill="#ff8a5c" fill-rule="evenodd" />
-      </g>
+  <g transform="translate(0 3.2)">
+    <g clip-path="url(#o0)">
+      <path transform="skewX(-13) translate(7.5 0)" d="M32 6a26 26 0 1 1 0 52a26 26 0 1 1 0-52ZM32 19a13 13 0 1 0 0 26a13 13 0 1 0 0-26Z" fill="#ff8a5c" fill-rule="evenodd" />
     </g>
-    <g transform="translate(0 1)">
-      <g clip-path="url(#s1)">
-        <path transform="skewX(-13) translate(7.5 0)" d="M32 7a25 25 0 1 1 0 50a25 25 0 1 1 0-50ZM32 20.5a11.5 11.5 0 1 0 0 23a11.5 11.5 0 1 0 0-23Z" fill="#7c6fff" fill-rule="evenodd" />
-      </g>
+  </g>
+  <g transform="translate(0 1.1)">
+    <g clip-path="url(#o1)">
+      <path transform="skewX(-13) translate(7.5 0)" d="M32 6a26 26 0 1 1 0 52a26 26 0 1 1 0-52ZM32 19a13 13 0 1 0 0 26a13 13 0 1 0 0-26Z" fill="#8275ff" fill-rule="evenodd" />
     </g>
-    <g transform="translate(0 -1)">
-      <g clip-path="url(#s2)">
-        <path transform="skewX(-13) translate(7.5 0)" d="M32 7a25 25 0 1 1 0 50a25 25 0 1 1 0-50ZM32 20.5a11.5 11.5 0 1 0 0 23a11.5 11.5 0 1 0 0-23Z" fill="#6fa0ff" fill-rule="evenodd" />
-      </g>
+  </g>
+  <g transform="translate(0 -1.1)">
+    <g clip-path="url(#o2)">
+      <path transform="skewX(-13) translate(7.5 0)" d="M32 6a26 26 0 1 1 0 52a26 26 0 1 1 0-52ZM32 19a13 13 0 1 0 0 26a13 13 0 1 0 0-26Z" fill="#6fa4ff" fill-rule="evenodd" />
     </g>
-    <g transform="translate(0 -3)">
-      <g clip-path="url(#s3)">
-        <path transform="skewX(-13) translate(7.5 0)" d="M32 7a25 25 0 1 1 0 50a25 25 0 1 1 0-50ZM32 20.5a11.5 11.5 0 1 0 0 23a11.5 11.5 0 1 0 0-23Z" fill="#4fc7da" fill-rule="evenodd" />
-      </g>
+  </g>
+  <g transform="translate(0 -3.2)">
+    <g clip-path="url(#o3)">
+      <path transform="skewX(-13) translate(7.5 0)" d="M32 6a26 26 0 1 1 0 52a26 26 0 1 1 0-52ZM32 19a13 13 0 1 0 0 26a13 13 0 1 0 0-26Z" fill="#4fc7da" fill-rule="evenodd" />
     </g>
   </g>
 </svg>
