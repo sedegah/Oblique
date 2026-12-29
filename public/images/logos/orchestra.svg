@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <circle cx="256" cy="256" r="256" fill="#16171b"/>
+  <mask id="k" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <rect width="512" height="512" fill="#fff"/>
+    <path d="M122 408L404 92" stroke="#000" stroke-width="72" stroke-linecap="round"/>
+  </mask>
+  <circle mask="url(#k)" cx="256" cy="256" r="134" fill="none" stroke="#8fcbd8" stroke-width="62"/>
+  <path d="M122 408L404 92" stroke="#ffffff" stroke-width="32" stroke-linecap="round"/>
+  <circle cx="122" cy="408" r="30" fill="#ffffff"/>
+</svg>

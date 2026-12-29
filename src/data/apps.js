@@ -1,0 +1,228 @@
+// To add an app, copy one entry.
+// c is its accent colour, on is the text colour on top of it.
+// shots: [label, localImagePath] pairs.
+// wipe (optional): [beforeImagePath, afterImagePath].
+
+export const APPS = [
+  {
+    id: 'docs',
+    name: 'Docs',
+    c: '#e8825f',
+    on: '#161222',
+    logo: './images/logos/docs.svg',
+    tag: 'PDF and Office tools',
+    heroTag: 'Work on documents privately',
+    text: 'Merge, compress, convert, edit, sign and compare documents. Free and offline on Windows and Linux.',
+    get: [
+      [
+        'Download for Windows',
+        'https://github.com/sedegah/Oblique-Docs/releases/download/v0.1.1/ObliqueDocs-Setup-0.1.1.exe',
+      ],
+      [
+        'Linux and other options',
+        'https://github.com/sedegah/Oblique-Docs/releases/latest',
+      ],
+    ],
+    site: 'https://docs.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/Oblique-Docs',
+    feats: [
+      [
+        'Organise',
+        'Merge, split, remove, extract and reorder pages, or turn scans into a PDF.',
+        '#e8825f',
+      ],
+      [
+        'Optimise',
+        'Compress PDFs, images and Office files, repair damaged PDFs and make scans searchable.',
+        '#a9d160',
+      ],
+      [
+        'Convert',
+        'Move between PDF, Word, Excel, PowerPoint, JPG and more. Office conversions use your installed Microsoft Office.',
+        '#edc24f',
+      ],
+      [
+        'Edit',
+        'Rotate, crop, number pages, add watermarks and place text or images.',
+        '#5cb8e0',
+      ],
+      [
+        'Secure',
+        'Add or remove a known password, sign, and compare two documents word by word.',
+        '#e486bd',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'Windows and Linux'],
+      [
+        'Where files go',
+        'New copies in Downloads\\Oblique. Originals are never overwritten.',
+      ],
+      ['Shortcuts', 'Ctrl+O opens files. Ctrl+K searches tools.'],
+      [
+        'Install from a terminal',
+        '<code>winget install KimathiSedegah.ObliqueDocs</code>',
+      ],
+    ],
+    shots: [
+      ['Home', './images/docs/home.webp'],
+      ['Merge', './images/docs/merge.webp'],
+      ['Watermark', './images/docs/watermark.webp'],
+      ['Compare', './images/docs/compare.webp'],
+    ],
+  },
+  {
+    id: 'studio',
+    name: 'Studio',
+    c: '#4b3bff',
+    on: '#fff',
+    logo: './images/logos/studio.svg',
+    tag: 'Photo editing',
+    heroTag: 'Edit photos on your computer',
+    text: 'Sharpen faces, remove backgrounds and develop camera files. Free for Windows 10 and 11.',
+    get: [
+      [
+        'Download for Windows',
+        'https://studio.obliquesuite.com/downloads/ObliqueSetup-v1.0.0.exe',
+      ],
+    ],
+    site: 'https://studio.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/Oblique',
+    feats: [
+      [
+        'One-click polish',
+        'Clearer faces, eyes, hair and detail that still look natural.',
+        '#4b3bff',
+      ],
+      [
+        'Background removal',
+        'Keep the cutout see-through or set it on white, black or dark.',
+        '#4b3bff',
+      ],
+      [
+        'Looks and sliders',
+        'Five ready-made looks, your own saved looks, plus light, colour, crop and blemish tools.',
+        '#4b3bff',
+      ],
+      [
+        'Camera files',
+        'Open Canon, Sony, Nikon and Fujifilm photos directly.',
+        '#4b3bff',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'Windows 10 and 11 (64-bit)'],
+      [
+        'Hardware',
+        '8 GB RAM recommended. A graphics card with 2 GB or more of video memory is required to run the full system.',
+      ],
+      ['Where files go', 'Pictures\\Oblique, as PNG, JPEG, WebP or TIFF.'],
+      ['Shortcuts', 'Ctrl+U polishes. Hold Space to see the original.'],
+    ],
+    float: './images/studio/editor.webp',
+    wipe: ['./images/studio/before.webp', './images/studio/after.webp'],
+    shots: [
+      ['Portrait', './images/studio/look-portrait.webp'],
+      ['Studio', './images/studio/look-studio.webp'],
+      ['Editorial', './images/studio/look-editorial.webp'],
+      ['Cinema', './images/studio/look-cinema.webp'],
+      ['Night', './images/studio/look-night.webp'],
+    ],
+  },
+  {
+    id: 'acadience',
+    name: 'Acadience',
+    full: 'Acadience',
+    c: '#6f9bff',
+    on: '#0f0c1a',
+    logo: './images/logos/acadience.svg',
+    tag: 'University attendance',
+    heroTag: 'Take verified attendance',
+    text: 'Verified lecture attendance for universities. Students check in from their phones with no app to install.',
+    get: [['Open Acadience', 'https://acadience.obliquesuite.com/']],
+    site: 'https://acadience.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/acadience-system',
+    feats: [
+      [
+        'Rotating QR check-in',
+        'The code keeps changing, so screenshots and forwarded codes quickly go stale.',
+        '#6f9bff',
+      ],
+      [
+        'Venue and device checks',
+        'Check-ins are tested against the lecture venue, the student’s enrolment and their device.',
+        '#6f9bff',
+      ],
+      [
+        'Lecturer review',
+        'Watch check-ins arrive live and decide on the uncertain ones yourself.',
+        '#6f9bff',
+      ],
+      [
+        'Reports',
+        'Export attendance as PDF, Excel or CSV, and alert students before they fall below the threshold.',
+        '#6f9bff',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'The web, including students’ phones'],
+      ['For', 'Universities, lecturers and students'],
+      [
+        'Location',
+        'Used to confirm a student is at the venue when they check in.',
+      ],
+    ],
+    shots: [
+      ['Dashboard', './images/acadience/dashboard.webp'],
+      ['Report', './images/acadience/report.webp'],
+    ],
+  },
+  {
+    id: 'orchestra',
+    name: 'Orchestra',
+    full: 'Orchestra',
+    c: '#4fb3c6',
+    on: '#0f0c1a',
+    logo: './images/logos/orchestra.svg',
+    tag: 'Exam timetables',
+    heroTag: 'Plan your exams',
+    text: 'Turns the University of Ghana examination timetable into your own schedule, with venues, clash alerts and countdowns.',
+    get: [['Open Orchestra', 'https://orchstra.obliquesuite.com/']],
+    site: 'https://orchstra.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/Orchstra',
+    feats: [
+      [
+        'Your papers in order',
+        'Pick your registered courses and see each exam by date and time.',
+        '#4fb3c6',
+      ],
+      [
+        'Venue matching',
+        'Add your index number to match the exact hall range where the timetable allows it.',
+        '#4fb3c6',
+      ],
+      [
+        'Clash alerts',
+        'Spot overlapping papers and tight gaps, with a countdown to the next one.',
+        '#4fb3c6',
+      ],
+      [
+        'Take it with you',
+        'Download a PDF, add exams to your calendar or copy a link.',
+        '#4fb3c6',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'The web, on phones and computers'],
+      ['Account', 'None needed'],
+      [
+        'Please note',
+        'Not an official University of Ghana service. Confirm dates, times and venues with STS.',
+      ],
+    ],
+    shots: [
+      ['Your timetable', './images/orchestra/timetable.webp'],
+      ['Pick courses', './images/orchestra/pick-courses.webp'],
+    ],
+  },
+];

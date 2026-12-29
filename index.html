@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oblique: apps for documents, photos and campus life</title>
+    <meta
+      name="description"
+      content="Oblique Docs and Studio work on your own computer. Acadience and Orchestra serve campus life on the web."
+    />
+    <meta name="theme-color" content="#0f0c1a" />
+    <link rel="icon" type="image/svg+xml" href="./images/logos/oblique-icon.svg" />
+  </head>
+  <body>
+    <div class="bar" aria-hidden="true"></div>
+    <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <nav aria-label="Main">
+      <a class="logo" href="#" aria-label="Oblique Suite">
+        <img src="./images/logos/oblique-lockup-dark.svg" alt="Oblique" />
+      </a>
+      <a class="get" href="#apps">Get the apps</a>
+    </nav>
+
+    <nav class="float-dock" id="float-dock" aria-label="Quick navigation">
+      <a class="dock-home" href="#" aria-label="Back to top">
+        <img src="./images/logos/oblique-icon.svg" alt="Oblique Suite" />
+      </a>
+      <span class="dock-sep" aria-hidden="true"></span>
+      <div class="dock-apps" id="float-menu"></div>
+    </nav>
+
+    <main>
+      <header>
+        <div class="hero">
+          <div>
+            <h1><span>Made for</span><span>real work.</span></h1>
+            <p>
+              Handle documents and photos privately on your own computer, and
+              take verified attendance and plan your exams on campus.
+            </p>
+          </div>
+          <div class="show">
+            <img
+              src="./images/docs/home.webp"
+              alt="Oblique Docs home screen"
+              style="border-radius: 10px"
+            />
+            <img
+              class="float"
+              src="./images/studio/editor.webp"
+              alt="Oblique Studio editor"
+            />
+          </div>
+        </div>
+        <div class="dock" id="dock"></div>
+      </header>
+
+      <div class="band" aria-hidden="true"><div></div></div>
+
+      <div id="apps"></div>
+
+      <section class="wrap app">
+        <h2>Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Are my files uploaded anywhere?</summary>
+            <p>
+              Docs and Studio process your files on your own computer. Acadience
+              and Orchestra are web apps, so what you enter there is handled
+              online.
+            </p>
+          </details>
+          <details>
+            <summary>Do the apps cost anything?</summary>
+            <p>Docs and Studio are both free.</p>
+          </details>
+          <details>
+            <summary>Do I need all of them?</summary>
+            <p>
+              No. Each app works on its own, and Acadience and Orchestra run in
+              the browser.
+            </p>
+          </details>
+          <details>
+            <summary>How do I update Docs?</summary>
+            <p>
+              It checks for new versions and lets you choose when to install.
+              You can also check under Settings, then Updates.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="end">
+        <div class="wrap">
+          <h2>Pick your app.</h2>
+          <div class="btns">
+            <a class="btn" href="#docs">Get Docs</a>
+            <a class="btn alt" href="#studio">Get Studio</a>
+            <a class="btn alt" href="#acadience">Open Acadience</a>
+            <a class="btn alt" href="#orchestra">Open Orchestra</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="footer-logo" href="#" aria-label="Oblique Suite">
+              <img
+                src="./images/logos/oblique-lockup-dark.svg"
+                alt="Oblique Suite"
+              />
+            </a>
+            <p>
+              Private desktop apps for documents and photos, alongside web tools
+              for campus life.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Apps</h4>
+            <div class="footer-list" id="footer-apps"></div>
+          </div>
+          <div class="footer-col">
+            <h4>GitHub &amp; Legal</h4>
+            <div class="footer-list" id="links"></div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>Oblique Suite</span>
+          <span>
+            Developed by
+            <a
+              class="credit"
+              href="https://github.com/sedegah"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Kimathi Sedegah</a
+            >
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

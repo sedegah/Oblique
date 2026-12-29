@@ -1,0 +1,19 @@
+{
+  "name": "oblique-suite-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Front-end showcase for the Oblique Suite (Docs, Studio, Acadience, and Orchestra).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource/instrument-sans": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
