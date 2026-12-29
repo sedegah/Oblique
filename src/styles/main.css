@@ -14,6 +14,8 @@
 html {
   scroll-behavior: smooth;
   overflow-x: clip;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 body {
@@ -21,6 +23,13 @@ body {
   color: var(--ink);
   font: 17px/1.55 'Instrument Sans', system-ui, sans-serif;
   overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 a {
@@ -927,17 +936,6 @@ details p {
 /* Responsive & Reduced Motion */
 /* Mobile & Compact Tablet Design (screens under 9 inches: <= 900px) */
 @media (max-width: 900px) {
-  html,
-  body {
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-  }
-
-  html::-webkit-scrollbar,
-  body::-webkit-scrollbar {
-    display: none;
-  }
-
   body {
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
@@ -958,11 +956,10 @@ details p {
     display: none !important;
   }
 
-  .float-dock,
-  .scrolled .float-dock {
-    opacity: 1;
-    pointer-events: auto;
-    transform: translate(-50%, 0);
+  .float-dock {
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, 28px);
     bottom: calc(16px + env(safe-area-inset-bottom, 0px));
     width: max-content;
     max-width: calc(100% - 16px);
@@ -972,6 +969,12 @@ details p {
     background: #161222f2;
     border: 1px solid #ffffff2b;
     box-shadow: 0 14px 40px #0009;
+  }
+
+  .scrolled .float-dock {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, 0);
   }
 
   .dock-home {
@@ -1024,10 +1027,10 @@ details p {
 
   /* Mobile Hero: Headline + 2x2 chamfered colored app cards */
   header {
-    min-height: calc(100svh - 92px);
-    justify-content: flex-start;
+    min-height: 100svh;
+    justify-content: center;
     padding-top: 32px;
-    padding-bottom: 24px;
+    padding-bottom: 32px;
     padding-inline: 20px;
   }
 

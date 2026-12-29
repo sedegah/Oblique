@@ -197,9 +197,8 @@ const floatDock = $('float-dock');
 
 function mark() {
   const scrolled = scrollY > 80;
-  const mobile = innerWidth <= 900;
   document.documentElement.classList.toggle('scrolled', scrolled);
-  floatDock.setAttribute('aria-hidden', String(!scrolled && !mobile));
+  floatDock.setAttribute('aria-hidden', String(!scrolled));
 
   APPS.forEach((a, i) => {
     const r = $(a.id).getBoundingClientRect();
