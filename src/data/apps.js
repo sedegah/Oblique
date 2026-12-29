@@ -225,4 +225,49 @@ export const APPS = [
       ['Pick courses', './images/orchestra/pick-courses.webp'],
     ],
   },
+  {
+    id: 'tempest',
+    name: 'Tempest',
+    full: 'Tempest',
+    c: '#ffb000',
+    on: '#141418',
+    logo: './images/logos/tempest.svg',
+    tag: 'Self-destructing files',
+    heroTag: 'Share files that vanish',
+    text: 'Share files through links that expire, lock with a password, or delete themselves after one download. Optional AES-256 encryption, no account needed.',
+    get: [['Open Tempest', 'https://tempest.obliquesuite.com/']],
+    site: 'https://tempest.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/Tempest',
+    feats: [
+      [
+        'Self-destruct links',
+        'Set links to expire in 10 minutes up to 7 days, or vanish right after a single download.',
+        '#ffb000',
+      ],
+      [
+        'AES-256 encryption',
+        'Optional file encryption with a unique key per upload so sensitive files stay sealed.',
+        '#ffb000',
+      ],
+      [
+        'Password lock',
+        'Require a password to unlock a link, with automatic lockout after repeated wrong attempts.',
+        '#ffb000',
+      ],
+      [
+        'Deleted for real',
+        'Once a link expires or hits its download limit, the file is permanently removed.',
+        '#ffb000',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'The web, on phones and computers'],
+      ['Account', 'None needed'],
+      ['File limit', 'Any file type up to 100 MB (executables blocked)'],
+    ],
+    shots: [
+      ['Overview', './images/tempest/home.png'],
+      ['Upload & rules', './images/tempest/upload.png'],
+    ],
+  },
 ];

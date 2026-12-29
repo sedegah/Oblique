@@ -360,10 +360,10 @@ header p {
 
 .dock {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(10px, 1.2vw, 16px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(8px, 1vw, 14px);
   margin-top: clamp(24px, 4.2vh, 52px);
-  padding-inline: clamp(14px, 2vw, 28px);
+  padding-inline: clamp(12px, 1.8vw, 24px);
   padding-bottom: clamp(18px, 3vh, 34px);
 }
 
@@ -372,20 +372,20 @@ header p {
   flex-direction: column;
   justify-content: space-between;
   align-items: flex-start;
-  min-height: clamp(150px, min(18.5vw, 24.5vh), 255px);
-  padding: clamp(14px, 2vh, 22px) clamp(16px, 1.8vw, 24px) clamp(16px, 2.4vh, 26px);
+  min-height: clamp(148px, min(17vw, 24vh), 245px);
+  padding: clamp(14px, 2vh, 20px) clamp(14px, 1.5vw, 20px) clamp(16px, 2.2vh, 24px);
   background: var(--c);
   color: var(--on);
   text-decoration: none;
-  transform: skewX(-12deg);
+  transform: skewX(-11deg);
   box-shadow: 0 24px 50px -24px #000b;
   transition: transform 0.28s cubic-bezier(0.2, 0.9, 0.3, 1), box-shadow 0.28s, filter 0.28s;
   animation: rise 0.75s cubic-bezier(0.2, 0.9, 0.2, 1) backwards;
 }
 
 .strip:nth-child(even) {
-  margin-top: clamp(14px, 2.5vh, 30px);
-  margin-bottom: calc(clamp(14px, 2.5vh, 30px) * -1);
+  margin-top: clamp(14px, 2.4vh, 28px);
+  margin-bottom: calc(clamp(14px, 2.4vh, 28px) * -1);
 }
 
 .strip:nth-child(2) {
@@ -400,13 +400,17 @@ header p {
   animation-delay: 0.24s;
 }
 
+.strip:nth-child(5) {
+  animation-delay: 0.32s;
+}
+
 .strip > * {
-  transform: skewX(12deg);
+  transform: skewX(11deg);
 }
 
 .strip img {
-  width: clamp(34px, min(3.4vw, 5.2vh), 48px);
-  height: clamp(34px, min(3.4vw, 5.2vh), 48px);
+  width: clamp(34px, min(3.2vw, 5vh), 46px);
+  height: clamp(34px, min(3.2vw, 5vh), 46px);
   border-radius: 10px;
   box-shadow: 0 8px 20px -6px #0007;
   transition: rotate 0.7s cubic-bezier(0.3, 1.5, 0.5, 1);
@@ -420,12 +424,12 @@ header p {
 
 .strip > span {
   display: block;
-  max-width: 17ch;
+  max-width: 16ch;
 }
 
 .strip b {
   display: block;
-  font-size: clamp(1.25rem, min(1.9vw, 2.7vh), 1.95rem);
+  font-size: clamp(1.18rem, min(1.65vw, 2.5vh), 1.75rem);
   font-style: italic;
   font-weight: 700;
   letter-spacing: -0.03em;
@@ -435,7 +439,7 @@ header p {
 
 .strip small {
   display: block;
-  font-size: clamp(0.82rem, min(1.02vw, 1.55vh), 1.02rem);
+  font-size: clamp(0.8rem, min(0.95vw, 1.5vh), 0.96rem);
   font-weight: 400;
   line-height: 1.32;
   opacity: 0.92;
@@ -443,7 +447,7 @@ header p {
 
 .strip:hover,
 .strip:focus-visible {
-  transform: skewX(-12deg) translateY(-10px);
+  transform: skewX(-11deg) translateY(-10px);
   box-shadow: 0 36px 64px -22px #000e;
   filter: brightness(1.06);
 }
@@ -730,7 +734,8 @@ h2 {
   object-position: top;
 }
 
-#orchestra .stage {
+#orchestra .stage,
+#tempest .stage {
   aspect-ratio: 16 / 10;
   object-position: top;
 }
@@ -1059,16 +1064,16 @@ details p {
     flex: 1;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-auto-rows: 1fr;
+    grid-auto-rows: auto;
     gap: 10px;
-    margin-top: 28px;
+    margin-top: 24px;
     padding: 0;
-    max-height: 520px;
+    max-height: none;
   }
 
   .strip {
-    min-height: clamp(160px, 24svh, 230px);
-    padding: 18px 16px;
+    min-height: clamp(138px, 21svh, 200px);
+    padding: 16px 15px;
     margin: 0 !important;
     transform: none;
     border-radius: 14px;
@@ -1080,6 +1085,27 @@ details p {
       0 100%
     );
     box-shadow: 0 12px 28px -12px #0009;
+  }
+
+  .strip:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    min-height: 104px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+  }
+
+  .strip:last-child:nth-child(odd) img {
+    margin-bottom: 0;
+  }
+
+  .strip:last-child:nth-child(odd) b {
+    margin-top: 0;
+  }
+
+  .strip:last-child:nth-child(odd) > span {
+    max-width: none;
   }
 
   .strip > * {
@@ -1162,7 +1188,7 @@ details p {
     aspect-ratio: 4 / 5;
   }
 
-  /* Mobile Footer with 4-color top bar */
+  /* Mobile Footer with 5-color top bar */
   .site-footer {
     border-top: 0;
     padding-top: 40px;
@@ -1170,10 +1196,11 @@ details p {
     background:
       linear-gradient(
         90deg,
-        #e8825f 25%,
-        #4b3bff 0 50%,
-        #6f9bff 0 75%,
-        #4fb3c6 0
+        #e8825f 20%,
+        #4b3bff 0 40%,
+        #6f9bff 0 60%,
+        #4fb3c6 0 80%,
+        #ffb000 0
       )
       top / 100% 4px no-repeat,
       linear-gradient(180deg, #130f22, var(--bg));
@@ -1208,26 +1235,35 @@ details p {
 }
 
 @media (max-width: 440px) {
+  .dock-home {
+    padding: 0 8px 0 4px;
+  }
+
+  .dock-home img {
+    width: 30px;
+    height: 30px;
+  }
+
   .dock-apps a {
     min-width: 0;
-    width: 50px;
-    padding: 8px;
+    width: 44px;
+    padding: 6px;
     font-size: 0;
     gap: 0;
   }
 
   .dock-apps img {
-    width: 34px;
-    height: 34px;
+    width: 30px;
+    height: 30px;
   }
 
   .strip {
-    padding: 16px 14px;
+    padding: 15px 13px;
   }
 
   .strip img {
-    width: 44px;
-    height: 44px;
+    width: 42px;
+    height: 42px;
   }
 }
 

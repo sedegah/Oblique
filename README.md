@@ -23,6 +23,8 @@
   <a href="#acadience">Acadience</a>
   &nbsp;·&nbsp;
   <a href="#orchestra">Orchestra</a>
+  &nbsp;·&nbsp;
+  <a href="#tempest">Tempest</a>
 </p>
 
 ---
@@ -94,6 +96,22 @@ Turn the full exam timetable into your own clean, clash-checked schedule in seco
 
 **Access:** [Open Orchestra](https://orchstra.obliquesuite.com/)
 
+---
+
+### Tempest
+**Self-destructing file sharing - runs in the browser**
+
+Send files through links that expire, lock with a password, or vanish right after one download.
+
+- **Self-destruct links** - Set links to expire in 10 minutes up to 7 days, or disappear after a single download.
+- **AES-256 encryption** - Optional file encryption with a unique key per upload so sensitive files stay sealed.
+- **Password lock** - Protect links with a password and automatic lockout after repeated wrong attempts.
+- **Deleted for real** - Once a link expires or hits its download limit, the file is permanently removed.
+
+**How to use it:** Open Tempest, drop any file up to 100 MB, choose your expiry and protection rules, and share the link - no account required.
+
+**Access:** [Open Tempest](https://tempest.obliquesuite.com/)
+
 - **Your papers in order** - Pick your registered courses to see every exam by date and time.
 - **Venue matching** - Enter your index number to match your exact hall range where available.
 - **Clash alerts and countdowns** - Automatically flag overlapping papers or tight gaps, with a live countdown to your next exam.
@@ -105,9 +123,25 @@ Turn the full exam timetable into your own clean, clash-checked schedule in seco
 
 ---
 
+### Tempest
+**Self-destructing file sharing - runs in the browser**
+
+Send files through links that expire, lock with a password, or vanish right after one download.
+
+- **Self-destruct links** - Set links to expire in 10 minutes up to 7 days, or disappear after a single download.
+- **AES-256 encryption** - Optional file encryption with a unique key per upload so sensitive files stay sealed.
+- **Password lock** - Protect links with a password and automatic lockout after repeated wrong attempts.
+- **Deleted for real** - Once a link expires or hits its download limit, the file is permanently removed.
+
+**How to use it:** Open Tempest, drop any file up to 100 MB, choose your expiry and protection rules, and share the link - no account required.
+
+**Access:** [Open Tempest](https://tempest.obliquesuite.com/)
+
+---
+
 ### Good to Know
 
-- **Privacy:** Oblique Docs and Oblique Studio run completely on your own computer - your files never leave your device. Acadience and Orchestra are web apps, so information entered there is handled online.
+- **Privacy:** Oblique Docs and Oblique Studio run completely on your own computer - your files never leave your device. Acadience, Orchestra, and Tempest are web apps, so information entered or uploaded there is handled online.
 - **Pricing:** Oblique Docs and Oblique Studio are free.
 - **Updates:** Oblique Docs checks for updates automatically and lets you decide when to install (or check anytime under **Settings → Updates**).
 

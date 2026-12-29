@@ -158,7 +158,7 @@ if ('IntersectionObserver' in window) {
 const bar = document.querySelector('.bar');
 const track = document.querySelector('.band div');
 track.textContent =
-  'Timetable / Check in / Verify / Report / Merge / Compress / Convert / Sign / Compare / Polish / Cut out / Develop / '.repeat(
+  'Timetable / Check in / Verify / Encrypt / Vanish / Merge / Compress / Convert / Sign / Compare / Polish / Cut out / Develop / '.repeat(
     4
   );
 
