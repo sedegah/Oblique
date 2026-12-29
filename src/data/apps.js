@@ -65,7 +65,7 @@ export const APPS = [
       ],
     ],
     shots: [
-      ['Home', './images/docs/home.webp'],
+      ['Home', './images/docs/home.png'],
       ['Merge', './images/docs/merge.webp'],
       ['Watermark', './images/docs/watermark.webp'],
       ['Compare', './images/docs/compare.webp'],
@@ -212,7 +212,7 @@ export const APPS = [
       ['Where files go', 'Pictures\\Oblique, as PNG, JPEG, WebP or TIFF.'],
       ['Shortcuts', 'Ctrl+U polishes. Hold Space to see the original.'],
     ],
-    float: './images/studio/editor.webp',
+    float: './images/studio/editor.png',
     wipe: ['./images/studio/before.webp', './images/studio/after.webp'],
     shots: [
       ['Portrait', './images/studio/look-portrait.webp'],

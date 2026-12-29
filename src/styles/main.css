@@ -340,10 +340,11 @@ header {
 
 .hero .show > img:first-child {
   position: relative;
-  width: 100%;
-  height: auto;
+  width: auto;
+  max-width: 100%;
   max-height: clamp(240px, 40vh, 430px);
-  object-fit: contain;
+  height: auto;
+  margin-inline: auto;
   border-radius: 10px;
   border: 1px solid #ffffff28;
   box-shadow: 0 32px 70px -24px #000d;
@@ -353,10 +354,10 @@ header {
 }
 
 .hero .show .float {
-  width: 52%;
-  height: auto;
+  width: auto;
+  max-width: 52%;
   max-height: clamp(150px, 25vh, 265px);
-  object-fit: contain;
+  height: auto;
   border: 1px solid #ffffff38;
   translate: var(--fx) var(--fy);
   transition: translate 0.25s ease-out;
