@@ -927,6 +927,17 @@ details p {
 /* Responsive & Reduced Motion */
 /* Mobile & Compact Tablet Design (screens under 9 inches: <= 900px) */
 @media (max-width: 900px) {
+  html,
+  body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
   body {
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
