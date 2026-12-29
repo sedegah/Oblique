@@ -115,96 +115,28 @@ $('links').innerHTML =
 // Scroll reveal & initial wipe demo sweep
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// Animated hero showcase: cycles through all 5 apps, syncs on dock hover, and adds subtle 3D depth tilt
+// Subtle 2D pointer parallax on the Docs + Studio hero showcase (keeps text razor-sharp)
 const heroStage = $('hero-stage');
-const heroMain = $('hero-main');
-const heroFloat = $('hero-float');
 
-if (heroStage && heroMain && heroFloat) {
-  const heroSlides = APPS.map((a) => ({
-    c: a.c,
-    main: a.float || a.shots[0][1],
-    mainAlt: `${a.full || 'Oblique ' + a.name} preview`,
-    float: a.wipe ? a.wipe[1] : a.shots[1][1],
-    floatAlt: `${a.full || 'Oblique ' + a.name} secondary view`,
-  }));
+if (heroStage && !calm) {
+  const headerEl = document.querySelector('header');
+  headerEl.addEventListener('pointermove', (e) => {
+    const r = heroStage.getBoundingClientRect();
+    if (!r.width || !r.height) return;
+    const dx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - 0.5) * 2));
+    const dy = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height - 0.5) * 2));
+    heroStage.style.setProperty('--mx', `${(dx * -5).toFixed(1)}px`);
+    heroStage.style.setProperty('--my', `${(dy * -4).toFixed(1)}px`);
+    heroStage.style.setProperty('--fx', `${(dx * 10).toFixed(1)}px`);
+    heroStage.style.setProperty('--fy', `${(dy * 8).toFixed(1)}px`);
+  });
 
-  let slideIdx = 0;
-  let paused = false;
-
-  const showSlide = (i, animate = true) => {
-    const s = heroSlides[i];
-    if (!s) return;
-    slideIdx = i;
-    heroStage.style.setProperty('--glow', s.c);
-    heroMain.src = s.main;
-    heroMain.alt = s.mainAlt;
-    heroFloat.src = s.float;
-    heroFloat.alt = s.floatAlt;
-
-    if (animate && !calm) {
-      heroMain.classList.remove('switching');
-      heroFloat.classList.remove('switching');
-      void heroMain.offsetWidth;
-      heroMain.classList.add('switching');
-      heroFloat.classList.add('switching');
-    }
-  };
-
-  if (!calm) {
-    // Auto-cycle every 4.2s when not hovered
-    setInterval(() => {
-      if (!paused && !document.hidden) {
-        showSlide((slideIdx + 1) % heroSlides.length, true);
-      }
-    }, 4200);
-
-    // Hovering or focusing any dock strip previews that app immediately
-    const dockStrips = $('dock').querySelectorAll('.strip');
-    dockStrips.forEach((strip, i) => {
-      strip.addEventListener('pointerenter', () => {
-        paused = true;
-        if (slideIdx !== i) showSlide(i, true);
-      });
-      strip.addEventListener('focus', () => {
-        paused = true;
-        if (slideIdx !== i) showSlide(i, true);
-      });
-      strip.addEventListener('pointerleave', () => {
-        paused = false;
-      });
-      strip.addEventListener('blur', () => {
-        paused = false;
-      });
-    });
-
-    // Subtle 3D tilt & parallax depth on pointer move over hero
-    const headerEl = document.querySelector('header');
-    headerEl.addEventListener('pointermove', (e) => {
-      const r = heroStage.getBoundingClientRect();
-      if (!r.width || !r.height) return;
-      const dx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - 0.5) * 2));
-      const dy = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height - 0.5) * 2));
-      heroStage.style.setProperty('--ry', `${(dx * 4.5).toFixed(2)}deg`);
-      heroStage.style.setProperty('--rx', `${(-dy * 3.5).toFixed(2)}deg`);
-      heroStage.style.setProperty('--px', `${(dx * 10).toFixed(1)}px`);
-      heroStage.style.setProperty('--py', `${(dy * 8).toFixed(1)}px`);
-    });
-
-    headerEl.addEventListener('pointerleave', () => {
-      heroStage.style.setProperty('--rx', '0deg');
-      heroStage.style.setProperty('--ry', '0deg');
-      heroStage.style.setProperty('--px', '0px');
-      heroStage.style.setProperty('--py', '0px');
-    });
-
-    heroStage.addEventListener('pointerenter', () => {
-      paused = true;
-    });
-    heroStage.addEventListener('pointerleave', () => {
-      paused = false;
-    });
-  }
+  headerEl.addEventListener('pointerleave', () => {
+    heroStage.style.setProperty('--mx', '0px');
+    heroStage.style.setProperty('--my', '0px');
+    heroStage.style.setProperty('--fx', '0px');
+    heroStage.style.setProperty('--fy', '0px');
+  });
 }
 
 function sweep(w) {
