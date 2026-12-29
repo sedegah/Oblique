@@ -1197,10 +1197,10 @@ details p {
       linear-gradient(
         90deg,
         #e8825f 20%,
-        #4b3bff 0 40%,
-        #6f9bff 0 60%,
-        #4fb3c6 0 80%,
-        #ffb000 0
+        #6f9bff 0 40%,
+        #ffb000 0 60%,
+        #4b3bff 0 80%,
+        #4fb3c6 0
       )
       top / 100% 4px no-repeat,
       linear-gradient(180deg, #130f22, var(--bg));

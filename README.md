@@ -10,7 +10,7 @@
 
 <p align="center">
   Focused apps for handling documents and photos privately on your own computer,<br />
-  alongside web tools built for campus life.
+  alongside web tools built for campus life and private file sharing.
 </p>
 
 <p align="center">
@@ -18,18 +18,18 @@
   &nbsp;·&nbsp;
   <a href="#oblique-docs">Docs</a>
   &nbsp;·&nbsp;
-  <a href="#oblique-studio">Studio</a>
-  &nbsp;·&nbsp;
   <a href="#acadience">Acadience</a>
   &nbsp;·&nbsp;
-  <a href="#orchestra">Orchestra</a>
-  &nbsp;·&nbsp;
   <a href="#tempest">Tempest</a>
+  &nbsp;·&nbsp;
+  <a href="#oblique-studio">Studio</a>
+  &nbsp;·&nbsp;
+  <a href="#orchestra">Orchestra</a>
 </p>
 
 ---
 
-Every app in the Oblique Suite stands on its own. Install only what you need on your computer, or open the campus apps straight in your browser - no bundled bloat, no account walls where they don't belong.
+Every app in the Oblique Suite stands on its own. Install only what you need on your computer, or open the web apps straight in your browser - no bundled bloat, no account walls where they don't belong.
 
 ---
 
@@ -50,22 +50,6 @@ Work with everyday documents without ever uploading a file.
 
 ---
 
-### Oblique Studio
-**Photo editing - free and offline on Windows 10 & 11**
-
-Clean up portraits, remove backgrounds, and develop camera files locally on your machine.
-
-- **One-click polish** - Sharper faces, eyes, hair, and fine detail that still look natural (`Ctrl+U`).
-- **Background removal** - Export transparent cutouts or place subjects on white, black, or dark backdrops.
-- **Looks and adjustments** - Switch between five built-in looks (*Portrait*, *Studio*, *Editorial*, *Cinema*, *Night*), save your own, and fine-tune light, colour, crop, and blemishes.
-- **Camera files** - Open Canon, Sony, Nikon, and Fujifilm RAW photos directly.
-
-**How to use it:** Open a photo, polish in one click or choose a look, and hold `Space` at any time to compare against the original. Finished photos are saved to `Pictures\Oblique`.
-
-**Access:** [Website](https://studio.obliquesuite.com/) · [Download for Windows](https://studio.obliquesuite.com/downloads/ObliqueSetup-v1.0.0.exe)
-
----
-
 ### Acadience
 **Verified lecture attendance for universities - runs in the browser**
 
@@ -82,22 +66,6 @@ Fast, trustworthy attendance without paper sign-in sheets or extra phone apps.
 
 ---
 
-### Orchestra
-**Personal exam timetables for University of Ghana students - runs in the browser**
-
-Turn the full exam timetable into your own clean, clash-checked schedule in seconds.
-
-- **Your papers in order** - Pick your registered courses to see every exam by date and time.
-- **Venue matching** - Enter your index number to match your exact hall range where available.
-- **Clash alerts and countdowns** - Automatically flag overlapping papers or tight gaps, with a live countdown to your next exam.
-- **Take it with you** - Download a PDF, add exams to your calendar, or copy a link to share.
-
-**How to use it:** Open Orchestra on your phone or computer no account required. *(Not an official University of Ghana service; always confirm dates, times, and venues with STS.)*
-
-**Access:** [Open Orchestra](https://orchstra.obliquesuite.com/)
-
----
-
 ### Tempest
 **Self-destructing file sharing - runs in the browser**
 
@@ -111,6 +79,29 @@ Send files through links that expire, lock with a password, or vanish right afte
 **How to use it:** Open Tempest, drop any file up to 100 MB, choose your expiry and protection rules, and share the link - no account required.
 
 **Access:** [Open Tempest](https://tempest.obliquesuite.com/)
+
+---
+
+### Oblique Studio
+**Photo editing - free and offline on Windows 10 & 11**
+
+Clean up portraits, remove backgrounds, and develop camera files locally on your machine.
+
+- **One-click polish** - Sharper faces, eyes, hair, and fine detail that still look natural (`Ctrl+U`).
+- **Background removal** - Export transparent cutouts or place subjects on white, black, or dark backdrops.
+- **Looks and adjustments** - Switch between five built-in looks (*Portrait*, *Studio*, *Editorial*, *Cinema*, *Night*), save your own, and fine-tune light, colour, crop, and blemishes.
+- **Camera files** - Open Canon, Sony, Nikon, and Fujifilm RAW photos directly.
+
+**How to use it:** Open a photo, polish in one click or choose a look, and hold `Space` at any time to compare against the original. Finished photos are saved to `Pictures\Oblique`.
+
+**Access:** [Website](https://studio.obliquesuite.com/) · [Download for Windows](https://studio.obliquesuite.com/downloads/ObliqueSetup-v1.0.0.exe)
+
+---
+
+### Orchestra
+**Personal exam timetables for University of Ghana students - runs in the browser**
+
+Turn the full exam timetable into your own clean, clash-checked schedule in seconds.
 
 - **Your papers in order** - Pick your registered courses to see every exam by date and time.
 - **Venue matching** - Enter your index number to match your exact hall range where available.
@@ -123,27 +114,11 @@ Send files through links that expire, lock with a password, or vanish right afte
 
 ---
 
-### Tempest
-**Self-destructing file sharing - runs in the browser**
-
-Send files through links that expire, lock with a password, or vanish right after one download.
-
-- **Self-destruct links** - Set links to expire in 10 minutes up to 7 days, or disappear after a single download.
-- **AES-256 encryption** - Optional file encryption with a unique key per upload so sensitive files stay sealed.
-- **Password lock** - Protect links with a password and automatic lockout after repeated wrong attempts.
-- **Deleted for real** - Once a link expires or hits its download limit, the file is permanently removed.
-
-**How to use it:** Open Tempest, drop any file up to 100 MB, choose your expiry and protection rules, and share the link - no account required.
-
-**Access:** [Open Tempest](https://tempest.obliquesuite.com/)
-
----
-
 ### Good to Know
 
-- **Privacy:** Oblique Docs and Oblique Studio run completely on your own computer - your files never leave your device. Acadience, Orchestra, and Tempest are web apps, so information entered or uploaded there is handled online.
+- **Privacy:** Oblique Docs and Oblique Studio run completely on your own computer - your files never leave your device. Acadience, Tempest, and Orchestra are web apps, so information entered or uploaded there is handled online.
 - **Pricing:** Oblique Docs and Oblique Studio are free.
-- **Updates:** Oblique Docs checks for updates automatically and lets you decide when to install (or check anytime under **Settings → Updates**).
+- **Updates:** Oblique Docs checks for updates automatically and lets you decide when to install (or check anytime under **Settings -> Updates**).
 
 ---
 

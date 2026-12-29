@@ -72,6 +72,99 @@ export const APPS = [
     ],
   },
   {
+    id: 'acadience',
+    name: 'Acadience',
+    full: 'Acadience',
+    c: '#6f9bff',
+    on: '#0f0c1a',
+    logo: './images/logos/acadience.svg',
+    tag: 'University attendance',
+    heroTag: 'Take verified attendance',
+    text: 'Verified lecture attendance for universities. Students check in from their phones with no app to install.',
+    get: [['Open Acadience', 'https://acadience.obliquesuite.com/']],
+    site: 'https://acadience.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/acadience-system',
+    feats: [
+      [
+        'Rotating QR check-in',
+        'The code keeps changing, so screenshots and forwarded codes quickly go stale.',
+        '#6f9bff',
+      ],
+      [
+        'Venue and device checks',
+        'Check-ins are tested against the lecture venue, the student’s enrolment and their device.',
+        '#6f9bff',
+      ],
+      [
+        'Lecturer review',
+        'Watch check-ins arrive live and decide on the uncertain ones yourself.',
+        '#6f9bff',
+      ],
+      [
+        'Reports',
+        'Export attendance as PDF, Excel or CSV, and alert students before they fall below the threshold.',
+        '#6f9bff',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'The web, including students’ phones'],
+      ['For', 'Universities, lecturers and students'],
+      [
+        'Location',
+        'Used to confirm a student is at the venue when they check in.',
+      ],
+    ],
+    shots: [
+      ['Dashboard', './images/acadience/dashboard.webp'],
+      ['Report', './images/acadience/report.webp'],
+    ],
+  },
+  {
+    id: 'tempest',
+    name: 'Tempest',
+    full: 'Tempest',
+    c: '#ffb000',
+    on: '#141418',
+    logo: './images/logos/tempest.svg',
+    tag: 'Self-destructing files',
+    heroTag: 'Share files that vanish',
+    text: 'Share files through links that expire, lock with a password, or delete themselves after one download. Optional AES-256 encryption, no account needed.',
+    get: [['Open Tempest', 'https://tempest.obliquesuite.com/']],
+    site: 'https://tempest.obliquesuite.com/',
+    repo: 'https://github.com/sedegah/Tempest',
+    feats: [
+      [
+        'Self-destruct links',
+        'Set links to expire in 10 minutes up to 7 days, or vanish right after a single download.',
+        '#ffb000',
+      ],
+      [
+        'AES-256 encryption',
+        'Optional file encryption with a unique key per upload so sensitive files stay sealed.',
+        '#ffb000',
+      ],
+      [
+        'Password lock',
+        'Require a password to unlock a link, with automatic lockout after repeated wrong attempts.',
+        '#ffb000',
+      ],
+      [
+        'Deleted for real',
+        'Once a link expires or hits its download limit, the file is permanently removed.',
+        '#ffb000',
+      ],
+    ],
+    facts: [
+      ['Runs on', 'The web, on phones and computers'],
+      ['Account', 'None needed'],
+      ['File limit', 'Any file type up to 100 MB (executables blocked)'],
+    ],
+    shots: [
+      ['Overview', './images/tempest/home.png'],
+      ['Upload & rules', './images/tempest/upload.png'],
+    ],
+  },
+  {
     id: 'studio',
     name: 'Studio',
     c: '#4b3bff',
@@ -130,54 +223,6 @@ export const APPS = [
     ],
   },
   {
-    id: 'acadience',
-    name: 'Acadience',
-    full: 'Acadience',
-    c: '#6f9bff',
-    on: '#0f0c1a',
-    logo: './images/logos/acadience.svg',
-    tag: 'University attendance',
-    heroTag: 'Take verified attendance',
-    text: 'Verified lecture attendance for universities. Students check in from their phones with no app to install.',
-    get: [['Open Acadience', 'https://acadience.obliquesuite.com/']],
-    site: 'https://acadience.obliquesuite.com/',
-    repo: 'https://github.com/sedegah/acadience-system',
-    feats: [
-      [
-        'Rotating QR check-in',
-        'The code keeps changing, so screenshots and forwarded codes quickly go stale.',
-        '#6f9bff',
-      ],
-      [
-        'Venue and device checks',
-        'Check-ins are tested against the lecture venue, the student’s enrolment and their device.',
-        '#6f9bff',
-      ],
-      [
-        'Lecturer review',
-        'Watch check-ins arrive live and decide on the uncertain ones yourself.',
-        '#6f9bff',
-      ],
-      [
-        'Reports',
-        'Export attendance as PDF, Excel or CSV, and alert students before they fall below the threshold.',
-        '#6f9bff',
-      ],
-    ],
-    facts: [
-      ['Runs on', 'The web, including students’ phones'],
-      ['For', 'Universities, lecturers and students'],
-      [
-        'Location',
-        'Used to confirm a student is at the venue when they check in.',
-      ],
-    ],
-    shots: [
-      ['Dashboard', './images/acadience/dashboard.webp'],
-      ['Report', './images/acadience/report.webp'],
-    ],
-  },
-  {
     id: 'orchestra',
     name: 'Orchestra',
     full: 'Orchestra',
@@ -223,51 +268,6 @@ export const APPS = [
     shots: [
       ['Your timetable', './images/orchestra/timetable.webp'],
       ['Pick courses', './images/orchestra/pick-courses.webp'],
-    ],
-  },
-  {
-    id: 'tempest',
-    name: 'Tempest',
-    full: 'Tempest',
-    c: '#ffb000',
-    on: '#141418',
-    logo: './images/logos/tempest.svg',
-    tag: 'Self-destructing files',
-    heroTag: 'Share files that vanish',
-    text: 'Share files through links that expire, lock with a password, or delete themselves after one download. Optional AES-256 encryption, no account needed.',
-    get: [['Open Tempest', 'https://tempest.obliquesuite.com/']],
-    site: 'https://tempest.obliquesuite.com/',
-    repo: 'https://github.com/sedegah/Tempest',
-    feats: [
-      [
-        'Self-destruct links',
-        'Set links to expire in 10 minutes up to 7 days, or vanish right after a single download.',
-        '#ffb000',
-      ],
-      [
-        'AES-256 encryption',
-        'Optional file encryption with a unique key per upload so sensitive files stay sealed.',
-        '#ffb000',
-      ],
-      [
-        'Password lock',
-        'Require a password to unlock a link, with automatic lockout after repeated wrong attempts.',
-        '#ffb000',
-      ],
-      [
-        'Deleted for real',
-        'Once a link expires or hits its download limit, the file is permanently removed.',
-        '#ffb000',
-      ],
-    ],
-    facts: [
-      ['Runs on', 'The web, on phones and computers'],
-      ['Account', 'None needed'],
-      ['File limit', 'Any file type up to 100 MB (executables blocked)'],
-    ],
-    shots: [
-      ['Overview', './images/tempest/home.png'],
-      ['Upload & rules', './images/tempest/upload.png'],
     ],
   },
 ];
