@@ -325,7 +325,7 @@ header {
   --px: 0px;
   --py: 0px;
   --glow: #e8825f;
-  padding-bottom: clamp(26px, 4.2vh, 52px);
+  padding-bottom: clamp(34px, 5.2vh, 64px);
   perspective: 1100px;
 }
 
@@ -344,7 +344,7 @@ header {
 .hero .show > img:first-child {
   position: relative;
   width: 100%;
-  max-height: clamp(210px, 34vh, 380px);
+  max-height: clamp(245px, 41vh, 450px);
   object-fit: cover;
   object-position: top;
   border-radius: 10px;
@@ -357,7 +357,7 @@ header {
 
 .hero .show .float {
   width: 50%;
-  max-height: clamp(130px, 21vh, 230px);
+  max-height: clamp(155px, 26vh, 275px);
   object-fit: cover;
   object-position: top;
   transform: translate3d(var(--px), var(--py), 0);
@@ -422,7 +422,7 @@ header p {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(8px, 1vw, 14px);
-  margin-top: clamp(24px, 4.2vh, 52px);
+  margin-top: clamp(18px, 3.2vh, 42px);
   padding-inline: clamp(12px, 1.8vw, 24px);
   padding-bottom: clamp(18px, 3vh, 34px);
 }
