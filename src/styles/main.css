@@ -1259,6 +1259,10 @@ details p {
     gap: 28px;
   }
 
+  .footer-apps-col {
+    display: none;
+  }
+
   .footer-list {
     gap: 0;
   }
