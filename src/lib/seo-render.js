@@ -322,7 +322,7 @@ export function renderAppPageHtml(appId) {
                     <img src="${o.logo}" alt="${displayName(o)} icon" width="32" height="32" />
                     <b>${displayName(o)}</b>
                   </div>
-                  <p>${o.tag} — ${o.heroTag}.</p>
+                  <p>${o.tag} - ${o.heroTag}.</p>
                 </a>`
             )
             .join('')}

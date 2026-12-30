@@ -14,7 +14,7 @@ export const APPS = [
     logo: '/images/logos/docs.svg',
     tag: 'PDF and Office tools',
     heroTag: 'Work on documents privately',
-    seoTitle: 'Oblique Docs — Free Offline PDF & Office Tools · Oblique Suite',
+    seoTitle: 'Oblique Docs - Free Offline PDF & Office Tools · Oblique Suite',
     seoDescription:
       'Merge, compress, convert, edit, sign, watermark, and compare PDF and Office files privately on Windows and Linux. Free and offline desktop app from Oblique Suite.',
     category: 'BusinessApplication',
@@ -88,7 +88,7 @@ export const APPS = [
     logo: '/images/logos/acadience.svg',
     tag: 'University attendance',
     heroTag: 'Take verified attendance',
-    seoTitle: 'Acadience — Verified University Attendance · Oblique Suite',
+    seoTitle: 'Acadience - Verified University Attendance · Oblique Suite',
     seoDescription:
       'Verified lecture attendance for universities with rotating QR codes, venue and device checks, live lecturer review, and PDF/Excel/CSV reports. Runs in any mobile browser.',
     category: 'EducationalApplication',
@@ -142,7 +142,7 @@ export const APPS = [
     logo: '/images/logos/tempest.svg',
     tag: 'Self-destructing files',
     heroTag: 'Share files that vanish',
-    seoTitle: 'Tempest — Self-Destructing Encrypted File Sharing · Oblique Suite',
+    seoTitle: 'Tempest - Self-Destructing Encrypted File Sharing · Oblique Suite',
     seoDescription:
       'Share files with expiring links, one-time downloads, password locks, and optional AES-256 encryption. No account needed, up to 100 MB per file.',
     category: 'SecurityApplication',
@@ -192,7 +192,7 @@ export const APPS = [
     logo: '/images/logos/studio.svg',
     tag: 'Photo editing',
     heroTag: 'Edit photos on your computer',
-    seoTitle: 'Oblique Studio — Offline Photo Editor for Windows · Oblique Suite',
+    seoTitle: 'Oblique Studio - Offline Photo Editor for Windows · Oblique Suite',
     seoDescription:
       'Sharpen faces, remove backgrounds, apply studio looks, and develop RAW camera files privately on your computer. Free photo editor for Windows 10 and 11.',
     category: 'MultimediaApplication',
@@ -257,7 +257,7 @@ export const APPS = [
     logo: '/images/logos/orchestra.svg',
     tag: 'Exam timetables',
     heroTag: 'Plan your exams',
-    seoTitle: 'Orchestra — University of Ghana Exam Timetables · Oblique Suite',
+    seoTitle: 'Orchestra - University of Ghana Exam Timetables · Oblique Suite',
     seoDescription:
       'Turn the University of Ghana examination timetable into your personal exam schedule with venue hall matching, clash alerts, countdowns, and PDF/calendar export.',
     category: 'EducationalApplication',
