@@ -3,31 +3,58 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Oblique: apps for documents, photos and campus life</title>
+    <title>Oblique Suite — Private Apps for Documents, Photos &amp; Campus Life</title>
     <meta
       name="description"
-      content="Oblique Docs and Studio work on your own computer. Acadience, Orchestra and Tempest run in the browser for campus life and private file sharing."
+      content="Oblique Suite brings together offline desktop apps for documents (Docs) and photos (Studio) alongside web tools for campus life and encrypted file sharing (Acadience, Tempest, Orchestra)."
     />
     <meta name="theme-color" content="#0f0c1a" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=3" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://obliquesuite.com/" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oblique Suite" />
+    <meta property="og:title" content="Oblique Suite — Private Apps for Documents, Photos &amp; Campus Life" />
+    <meta
+      property="og:description"
+      content="Handle documents and photos privately on your own computer with Oblique Docs and Studio, share self-destructing files with Tempest, and manage campus attendance and exams with Acadience and Orchestra."
+    />
+    <meta property="og:url" content="https://obliquesuite.com/" />
+    <meta property="og:image" content="https://obliquesuite.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Oblique Suite — Private Apps for Documents, Photos &amp; Campus Life" />
+    <meta
+      name="twitter:description"
+      content="Offline desktop apps for documents and photos, plus web tools for campus life and self-destructing file sharing."
+    />
+    <meta name="twitter:image" content="https://obliquesuite.com/og-image.png" />
+    <!-- @oblique:jsonld -->
   </head>
   <body>
     <div class="bar" aria-hidden="true"></div>
     <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
 
     <nav aria-label="Main">
-      <a class="logo" href="#" aria-label="Oblique Suite">
-        <img src="./images/logos/oblique-lockup-dark.svg" alt="Oblique" />
+      <a class="logo" href="/" aria-label="Oblique Suite">
+        <img src="/images/logos/oblique-lockup-dark.svg" alt="Oblique Suite" />
       </a>
       <a class="get" href="#apps">Get the apps</a>
     </nav>
 
     <nav class="float-dock" id="float-dock" aria-label="Quick navigation">
       <a class="dock-home" href="#" aria-label="Back to top">
-        <img src="./images/logos/oblique-icon.svg" alt="Oblique Suite" />
+        <img src="/images/logos/oblique-icon.svg" alt="Oblique Suite" />
       </a>
       <span class="dock-sep" aria-hidden="true"></span>
-      <div class="dock-apps" id="float-menu"></div>
+      <div class="dock-apps" id="float-menu"><!-- @oblique:float-menu --></div>
     </nav>
 
     <main>
@@ -44,23 +71,23 @@
             <img
               class="hero-main"
               id="hero-main"
-              src="./images/docs/home.png"
+              src="/images/docs/home.png"
               alt="Oblique Docs home screen"
             />
             <img
               class="float hero-float"
               id="hero-float"
-              src="./images/studio/editor.png"
+              src="/images/studio/editor.png"
               alt="Oblique Studio editor"
             />
           </div>
         </div>
-        <div class="dock" id="dock"></div>
+        <div class="dock" id="dock"><!-- @oblique:dock --></div>
       </header>
 
       <div class="band" aria-hidden="true"><div></div></div>
 
-      <div id="apps"></div>
+      <div id="apps"><!-- @oblique:apps --></div>
 
       <section class="wrap app">
         <h2>Common questions</h2>
@@ -98,11 +125,11 @@
         <div class="wrap">
           <h2>Pick your app.</h2>
           <div class="btns">
-            <a class="btn" href="#docs">Get Docs</a>
-            <a class="btn alt" href="#acadience">Open Acadience</a>
-            <a class="btn alt" href="#tempest">Open Tempest</a>
-            <a class="btn alt" href="#studio">Get Studio</a>
-            <a class="btn alt" href="#orchestra">Open Orchestra</a>
+            <a class="btn" href="/docs/">Get Docs</a>
+            <a class="btn alt" href="/acadience/">Open Acadience</a>
+            <a class="btn alt" href="/tempest/">Open Tempest</a>
+            <a class="btn alt" href="/studio/">Get Studio</a>
+            <a class="btn alt" href="/orchestra/">Open Orchestra</a>
           </div>
         </div>
       </section>
@@ -112,9 +139,9 @@
       <div class="wrap">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="footer-logo" href="#" aria-label="Oblique Suite">
+            <a class="footer-logo" href="/" aria-label="Oblique Suite">
               <img
-                src="./images/logos/oblique-lockup-dark.svg"
+                src="/images/logos/oblique-lockup-dark.svg"
                 alt="Oblique Suite"
               />
             </a>
@@ -125,11 +152,11 @@
           </div>
           <div class="footer-col footer-apps-col">
             <h4>Apps</h4>
-            <div class="footer-list" id="footer-apps"></div>
+            <div class="footer-list" id="footer-apps"><!-- @oblique:footer-apps --></div>
           </div>
           <div class="footer-col">
             <h4>GitHub &amp; Legal</h4>
-            <div class="footer-list" id="links"></div>
+            <div class="footer-list" id="links"><!-- @oblique:links --></div>
           </div>
         </div>
         <div class="footer-bottom">

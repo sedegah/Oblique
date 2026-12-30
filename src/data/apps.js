@@ -3,15 +3,23 @@
 // shots: [label, localImagePath] pairs.
 // wipe (optional): [beforeImagePath, afterImagePath].
 
+export const SITE_URL = 'https://obliquesuite.com';
+
 export const APPS = [
   {
     id: 'docs',
     name: 'Docs',
     c: '#e8825f',
     on: '#161222',
-    logo: './images/logos/docs.svg',
+    logo: '/images/logos/docs.svg',
     tag: 'PDF and Office tools',
     heroTag: 'Work on documents privately',
+    seoTitle: 'Oblique Docs — Free Offline PDF & Office Tools · Oblique Suite',
+    seoDescription:
+      'Merge, compress, convert, edit, sign, watermark, and compare PDF and Office files privately on Windows and Linux. Free and offline desktop app from Oblique Suite.',
+    category: 'BusinessApplication',
+    operatingSystem: 'Windows, Linux',
+    ogImage: '/images/docs/home.png',
     text: 'Merge, compress, convert, edit, sign and compare documents. Free and offline on Windows and Linux.',
     get: [
       [
@@ -65,10 +73,10 @@ export const APPS = [
       ],
     ],
     shots: [
-      ['Home', './images/docs/home.png'],
-      ['Merge', './images/docs/merge.webp'],
-      ['Watermark', './images/docs/watermark.webp'],
-      ['Compare', './images/docs/compare.webp'],
+      ['Home', '/images/docs/home.png'],
+      ['Merge', '/images/docs/merge.webp'],
+      ['Watermark', '/images/docs/watermark.webp'],
+      ['Compare', '/images/docs/compare.webp'],
     ],
   },
   {
@@ -77,9 +85,15 @@ export const APPS = [
     full: 'Acadience',
     c: '#6f9bff',
     on: '#0f0c1a',
-    logo: './images/logos/acadience.svg',
+    logo: '/images/logos/acadience.svg',
     tag: 'University attendance',
     heroTag: 'Take verified attendance',
+    seoTitle: 'Acadience — Verified University Attendance · Oblique Suite',
+    seoDescription:
+      'Verified lecture attendance for universities with rotating QR codes, venue and device checks, live lecturer review, and PDF/Excel/CSV reports. Runs in any mobile browser.',
+    category: 'EducationalApplication',
+    operatingSystem: 'Web, iOS, Android',
+    ogImage: '/images/acadience/dashboard.webp',
     text: 'Verified lecture attendance for universities. Students check in from their phones with no app to install.',
     get: [['Open Acadience', 'https://acadience.obliquesuite.com/']],
     site: 'https://acadience.obliquesuite.com/',
@@ -115,8 +129,8 @@ export const APPS = [
       ],
     ],
     shots: [
-      ['Dashboard', './images/acadience/dashboard.webp'],
-      ['Report', './images/acadience/report.webp'],
+      ['Dashboard', '/images/acadience/dashboard.webp'],
+      ['Report', '/images/acadience/report.webp'],
     ],
   },
   {
@@ -125,9 +139,15 @@ export const APPS = [
     full: 'Tempest',
     c: '#ffb000',
     on: '#141418',
-    logo: './images/logos/tempest.svg',
+    logo: '/images/logos/tempest.svg',
     tag: 'Self-destructing files',
     heroTag: 'Share files that vanish',
+    seoTitle: 'Tempest — Self-Destructing Encrypted File Sharing · Oblique Suite',
+    seoDescription:
+      'Share files with expiring links, one-time downloads, password locks, and optional AES-256 encryption. No account needed, up to 100 MB per file.',
+    category: 'SecurityApplication',
+    operatingSystem: 'Web',
+    ogImage: '/images/tempest/home.png',
     text: 'Share files through links that expire, lock with a password, or delete themselves after one download. Optional AES-256 encryption, no account needed.',
     get: [['Open Tempest', 'https://tempest.obliquesuite.com/']],
     site: 'https://tempest.obliquesuite.com/',
@@ -160,8 +180,8 @@ export const APPS = [
       ['File limit', 'Any file type up to 100 MB (executables blocked)'],
     ],
     shots: [
-      ['Overview', './images/tempest/home.png'],
-      ['Upload & rules', './images/tempest/upload.png'],
+      ['Overview', '/images/tempest/home.png'],
+      ['Upload & rules', '/images/tempest/upload.png'],
     ],
   },
   {
@@ -169,9 +189,15 @@ export const APPS = [
     name: 'Studio',
     c: '#4b3bff',
     on: '#fff',
-    logo: './images/logos/studio.svg',
+    logo: '/images/logos/studio.svg',
     tag: 'Photo editing',
     heroTag: 'Edit photos on your computer',
+    seoTitle: 'Oblique Studio — Offline Photo Editor for Windows · Oblique Suite',
+    seoDescription:
+      'Sharpen faces, remove backgrounds, apply studio looks, and develop RAW camera files privately on your computer. Free photo editor for Windows 10 and 11.',
+    category: 'MultimediaApplication',
+    operatingSystem: 'Windows 10, Windows 11',
+    ogImage: '/images/studio/editor.png',
     text: 'Sharpen faces, remove backgrounds and develop camera files. Free for Windows 10 and 11.',
     get: [
       [
@@ -212,14 +238,14 @@ export const APPS = [
       ['Where files go', 'Pictures\\Oblique, as PNG, JPEG, WebP or TIFF.'],
       ['Shortcuts', 'Ctrl+U polishes. Hold Space to see the original.'],
     ],
-    float: './images/studio/editor.png',
-    wipe: ['./images/studio/before.webp', './images/studio/after.webp'],
+    float: '/images/studio/editor.png',
+    wipe: ['/images/studio/before.webp', '/images/studio/after.webp'],
     shots: [
-      ['Portrait', './images/studio/look-portrait.webp'],
-      ['Studio', './images/studio/look-studio.webp'],
-      ['Editorial', './images/studio/look-editorial.webp'],
-      ['Cinema', './images/studio/look-cinema.webp'],
-      ['Night', './images/studio/look-night.webp'],
+      ['Portrait', '/images/studio/look-portrait.webp'],
+      ['Studio', '/images/studio/look-studio.webp'],
+      ['Editorial', '/images/studio/look-editorial.webp'],
+      ['Cinema', '/images/studio/look-cinema.webp'],
+      ['Night', '/images/studio/look-night.webp'],
     ],
   },
   {
@@ -228,9 +254,15 @@ export const APPS = [
     full: 'Orchestra',
     c: '#4fb3c6',
     on: '#0f0c1a',
-    logo: './images/logos/orchestra.svg',
+    logo: '/images/logos/orchestra.svg',
     tag: 'Exam timetables',
     heroTag: 'Plan your exams',
+    seoTitle: 'Orchestra — University of Ghana Exam Timetables · Oblique Suite',
+    seoDescription:
+      'Turn the University of Ghana examination timetable into your personal exam schedule with venue hall matching, clash alerts, countdowns, and PDF/calendar export.',
+    category: 'EducationalApplication',
+    operatingSystem: 'Web',
+    ogImage: '/images/orchestra/timetable.webp',
     text: 'Turns the University of Ghana examination timetable into your own schedule, with venues, clash alerts and countdowns.',
     get: [['Open Orchestra', 'https://orchstra.obliquesuite.com/']],
     site: 'https://orchstra.obliquesuite.com/',
@@ -266,8 +298,8 @@ export const APPS = [
       ],
     ],
     shots: [
-      ['Your timetable', './images/orchestra/timetable.webp'],
-      ['Pick courses', './images/orchestra/pick-courses.webp'],
+      ['Your timetable', '/images/orchestra/timetable.webp'],
+      ['Pick courses', '/images/orchestra/pick-courses.webp'],
     ],
   },
 ];

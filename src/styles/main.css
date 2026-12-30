@@ -1334,3 +1334,73 @@ details p {
     translate: 0 0;
   }
 }
+
+/* Dedicated app subpages & SEO title links */
+.app-title-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-title-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-color: var(--c, #fff);
+}
+
+.subpage-scene {
+  padding-top: 96px;
+}
+
+.subpage-scene .copy h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+  font-size: 0.92rem;
+  color: var(--mute);
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.more-apps {
+  padding-top: 24px;
+  padding-bottom: 88px;
+}
+
+.more-apps h2 {
+  font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+  margin-bottom: 24px;
+}
+
+.more-card {
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.more-card:hover {
+  transform: translateY(-3px);
+}
+
+.more-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.more-head img {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}

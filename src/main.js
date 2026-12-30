@@ -4,74 +4,28 @@ import '@fontsource/instrument-sans/700-italic.css';
 import './styles/main.css';
 
 import { APPS } from './data/apps.js';
+import {
+  renderAllAppSections,
+  renderFloatMenu,
+  renderFooterApps,
+  renderFooterLinks,
+  renderHeroDock,
+} from './lib/seo-render.js';
 
 const $ = (id) => document.getElementById(id);
-const vars = (app) => `style="--c:${app.c};--on:${app.on}"`;
 
-// Navigation links (floating bottom dock)
-$('float-menu').innerHTML = APPS.map(
-  (a) =>
-    `<a href="#${a.id}" ${vars(a)}><img src="${a.logo}" alt=""><span>${a.name}</span></a>`
-).join('');
+// Hydrate pre-rendered sections (render on client only if not already pre-rendered)
+if (!$('float-menu').children.length) {
+  $('float-menu').innerHTML = renderFloatMenu();
+}
 
-// Hero dock: staggered skewed app panels
-$('dock').innerHTML = APPS.map(
-  (a) =>
-    `<a class="strip" href="#${a.id}" ${vars(a)}><img src="${a.logo}" alt=""><span><b>${a.name}</b><small>${a.heroTag || a.tag}</small></span></a>`
-).join('');
+if (!$('dock').children.length) {
+  $('dock').innerHTML = renderHeroDock();
+}
 
-// App showcase sections
-$('apps').innerHTML = APPS.map((a, n) => {
-  const tabs = `<div class="tabs" role="group" aria-label="${a.name} preview">${a.shots
-    .map(
-      (s, i) => `<button aria-pressed="${!i}" data-i="${i}">${s[0]}</button>`
-    )
-    .join('')}</div>`;
-
-  const stage = `<img class="stage" src="${a.shots[0][1]}" alt="Oblique ${a.name}: ${a.shots[0][0]}">`;
-
-  const wipe = a.wipe
-    ? `<div class="wipe"><img src="${a.wipe[0]}" alt="Before editing"><img src="${a.wipe[1]}" alt="After one-click develop"><input type="range" min="-6" max="106" value="50" aria-label="Compare before and after"></div>`
-    : '';
-
-  const buttons =
-    a.get
-      .map((g, i) => `<a class="btn${i ? ' alt' : ''}" href="${g[1]}">${g[0]}</a>`)
-      .join('') +
-    (a.get[0][1] === a.site
-      ? ''
-      : `<a class="btn alt" href="${a.site}">Visit ${a.name}</a>`);
-
-  return `<section class="scene${n % 2 ? '' : ' dawn'}" id="${a.id}" ${vars(
-    a
-  ).replace('style="', 'style="--sky:#201a52;')}><div class="wrap app">
-    <div class="row">
-      <div class="copy">
-        <img src="${a.logo}" alt="">
-        <h2>${a.full || 'Oblique ' + a.name}</h2>
-        <p>${a.text}</p>
-        <div class="btns">${buttons}</div>
-      </div>
-      <div class="show">${
-        a.wipe
-          ? wipe + `<img class="float" src="${a.float}" alt="">`
-          : tabs + stage + `<img class="float" src="${a.shots[1][1]}" alt="">`
-      }</div>
-    </div>
-    ${a.wipe ? `<div class="look"><h3>Try the looks</h3>${tabs}${stage}</div>` : ''}
-    <h3>What ${a.name} does</h3>
-    <div class="grid">${a.feats
-      .map(
-        (f) =>
-          `<div class="feat" style="--k:${f[2]}"><b>${f[0]}</b><p>${f[1]}</p></div>`
-      )
-      .join('')}</div>
-    <h3>Good to know</h3>
-    <dl>${a.facts
-      .map((f) => `<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`)
-      .join('')}</dl>
-  </div></section>`;
-}).join('');
+if (!$('apps').children.length) {
+  $('apps').innerHTML = renderAllAppSections();
+}
 
 // Interactive preview tabs & before/after wipe slider
 APPS.forEach((a) => {
@@ -86,7 +40,7 @@ APPS.forEach((a) => {
       img.classList.remove('swap');
       void img.offsetWidth;
       img.classList.add('swap');
-      img.alt = `Oblique ${a.name}: ${s[0]}`;
+      img.alt = `${a.full || 'Oblique ' + a.name}: ${s[0]}`;
       btns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     });
   });
@@ -99,18 +53,14 @@ APPS.forEach((a) => {
   }
 });
 
-// Footer links
-$('footer-apps').innerHTML = APPS.map(
-  (a) =>
-    `<a href="#${a.id}" ${vars(a)}><i class="dot" aria-hidden="true"></i>${a.full || 'Oblique ' + a.name}</a>`
-).join('');
+// Footer links (hydrate only if not pre-rendered)
+if (!$('footer-apps').children.length) {
+  $('footer-apps').innerHTML = renderFooterApps();
+}
 
-$('links').innerHTML =
-  APPS.map(
-    (a) =>
-      `<a href="${a.repo}" target="_blank" rel="noopener noreferrer">${a.name} on GitHub</a>`
-  ).join('') +
-  '<a href="https://studio.obliquesuite.com/privacy" target="_blank" rel="noopener noreferrer">Studio privacy policy</a>';
+if (!$('links').children.length) {
+  $('links').innerHTML = renderFooterLinks();
+}
 
 // Scroll reveal & initial wipe demo sweep
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
