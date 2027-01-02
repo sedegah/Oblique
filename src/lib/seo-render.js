@@ -153,7 +153,7 @@ export function renderHomeJsonLd() {
         '@type': 'WebSite',
         '@id': `${SITE_URL}/#website`,
         name: 'Oblique Suite',
-        alternateName: ['Oblique', 'obliquesuite.com'],
+        alternateName: 'Oblique',
         url: `${SITE_URL}/`,
         description:
           'Private desktop apps for documents and photos (Oblique Docs and Studio) alongside web tools for campus life and self-destructing file sharing (Acadience, Tempest, and Orchestra).',
