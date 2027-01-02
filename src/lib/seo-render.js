@@ -12,7 +12,9 @@ const FAVICON_TAGS = `
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=4" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
-    <link rel="manifest" href="/site.webmanifest" />`;
+    <link rel="manifest" href="/site.webmanifest" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N32EWPN6GY"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N32EWPN6GY');</script>`;
 
 export function renderFloatMenu() {
   return APPS.map(
