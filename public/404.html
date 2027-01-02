@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found - Oblique Suite</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#0f0c1a" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=4" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0f0c1a;
+        --ink: #f3f1fa;
+        --mute: #c0bbd4;
+        --panel: #ffffff14;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 32px 24px;
+        background:
+          radial-gradient(80% 60% at 75% 20%, #4b3bff44, transparent 70%),
+          radial-gradient(60% 50% at 15% 85%, #e8825f33, transparent 70%),
+          var(--bg);
+        color: var(--ink);
+        font: 17px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif;
+      }
+      main {
+        max-width: 540px;
+        text-align: center;
+      }
+      .logo {
+        display: inline-block;
+        margin-bottom: 32px;
+      }
+      .logo img {
+        height: 36px;
+        width: auto;
+      }
+      .code {
+        font-size: clamp(4.5rem, 16vw, 7.5rem);
+        font-style: italic;
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        line-height: 0.95;
+        background: linear-gradient(90deg, #e8825f, #6f9bff, #ffb000, #4fb3c6);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      h1 {
+        font-size: clamp(1.6rem, 4vw, 2.2rem);
+        font-style: italic;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        margin-top: 12px;
+      }
+      p {
+        color: var(--mute);
+        margin: 14px auto 30px;
+        max-width: 38ch;
+      }
+      .btns {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        background: #e8825f;
+        color: #161222;
+        font-weight: 600;
+        text-decoration: none;
+        transform: skewX(-9deg);
+        transition: translate 0.2s;
+      }
+      .btn.alt {
+        background: var(--panel);
+        color: var(--ink);
+      }
+      .btn:hover {
+        translate: 0 -2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a class="logo" href="/" aria-label="Oblique Suite">
+        <img src="/images/logos/oblique-lockup-dark.svg" alt="Oblique Suite" />
+      </a>
+      <div class="code" aria-hidden="true">404</div>
+      <h1>This page isn't here.</h1>
+      <p>
+        The link may have moved or been mistyped. Head back to Oblique Suite to
+        pick an app.
+      </p>
+      <div class="btns">
+        <a class="btn" href="/">Back to Oblique Suite</a>
+        <a class="btn alt" href="/docs/">Docs</a>
+        <a class="btn alt" href="/acadience/">Acadience</a>
+        <a class="btn alt" href="/tempest/">Tempest</a>
+        <a class="btn alt" href="/studio/">Studio</a>
+        <a class="btn alt" href="/orchestra/">Orchestra</a>
+      </div>
+    </main>
+  </body>
+</html>

@@ -206,7 +206,7 @@ export const APPS = [
       ],
     ],
     site: 'https://studio.obliquesuite.com/',
-    repo: 'https://github.com/sedegah/Oblique',
+    repo: 'https://github.com/sedegah/Oblique-Studio',
     feats: [
       [
         'One-click polish',
